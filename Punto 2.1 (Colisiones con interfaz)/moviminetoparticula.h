@@ -31,9 +31,6 @@ public:
     void setVely(double v);
     void setPosx(double p);
     void setPosy(double p);
-
-    // ELIMINADO: QRectF boundingRect() const override;
-    // ELIMINADO: void paint(...) override;
 };
 
 #endif // MOVIMIENTOPARTICULA_H
